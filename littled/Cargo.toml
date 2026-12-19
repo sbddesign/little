@@ -20,7 +20,7 @@ clap = { version = "4.4", features = ["derive"] }
 tonic = "0.12.3"
 prost = "0.13.5"
 warp = "0.3"
-names = "0.14.0"
+names = { version = "0.14.0", default-features = false }
 shellexpand = "2.1"
 rand = "0.8"
 hex = "0.4.3"
